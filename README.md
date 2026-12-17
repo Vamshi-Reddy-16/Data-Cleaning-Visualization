@@ -1,36 +1,42 @@
 # Titanic Data Cleaning & Visualization
 
-## Project Overview
+> Prepare passenger data for analysis through cleaning, exploration and visualization.
 
-This project demonstrates data cleaning and visualization using the Titanic dataset.
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
 
-## Tools Used
+## Overview
 
-- Python
-- Pandas
-- NumPy
-- Matplotlib
-- Seaborn
+Prepare passenger data for analysis through cleaning, exploration and visualization. This learning-oriented project uses a Jupyter notebook to document the workflow and its outputs.
 
-## Tasks Performed
+## Workflow
 
-- Loaded the dataset
-- Checked data information
-- Handled missing values
-- Removed unnecessary columns
-- Checked duplicate rows
-- Created visualizations
-- Performed correlation analysis
+1. Inspect data types, dimensions and missing values.
+2. Handle missing values and remove unnecessary columns.
+3. Check duplicates and summarize cleaned data.
+4. Plot age, survival, class and gender distributions, box plots and correlations.
 
-## Visualizations
+## Repository contents
 
-- Age Distribution
-- Survival Count
-- Passenger Class Distribution
-- Gender Distribution
-- Age Box Plot
-- Correlation Heatmap
+| File | Purpose |
+| --- | --- |
+| [`DataCleaning.ipynb`](./DataCleaning.ipynb) | Notebook containing code and analysis |
+| [`Titanic-Dataset.csv`](./Titanic-Dataset.csv) | Input dataset |
 
-## Conclusion
+## Technology stack
 
-The dataset was successfully cleaned and visualized, making it ready for further machine learning and analysis.
+Python, Pandas, NumPy, Matplotlib, Seaborn, Jupyter.
+
+## Getting started
+
+```bash
+git clone https://github.com/Vamshi-Reddy-16/Data-Cleaning-Visualization.git
+cd Data-Cleaning-Visualization
+python -m pip install jupyter pandas numpy matplotlib seaborn
+python -m jupyter notebook DataCleaning.ipynb
+```
+
+Run the notebook cells in order from the repository directory. Refer to the notebook for exact preprocessing choices and results.
+
+## Author
+
+[Kotha Vamshidhar Reddy](https://github.com/Vamshi-Reddy-16) · CSE (AI & ML)
