@@ -40,3 +40,7 @@ Run the notebook cells in order from the repository directory. Refer to the note
 ## Author
 
 [Kotha Vamshidhar Reddy](https://github.com/Vamshi-Reddy-16) · CSE (AI & ML)
+
+## Data-quality checks
+
+Run `python data_quality.py` to report missing values and duplicate rows, and `python validate_dataset.py` to check Titanic-specific field validity. `missingness.missingness_patterns(path)` describes which columns are missing together; it does not impute or edit the source. Run `python -m unittest discover -v` to verify the utilities.
